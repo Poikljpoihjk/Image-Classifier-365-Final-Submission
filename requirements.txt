@@ -1,0 +1,8 @@
+numpy>=1.24,<3
+Pillow>=10.0
+pandas>=2.0
+matplotlib>=3.7
+torch>=2.1
+torchvision>=0.16
+open_clip_torch>=2.24
+pytest>=7
